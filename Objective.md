@@ -1,0 +1,1 @@
+To provide a tool to assist Camp committee to communicate to campers.
