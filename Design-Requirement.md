@@ -1,0 +1,8 @@
+## Design System
+
+### Material
+https://material.io/design/
+- This is the main design guideline we're following because there's something easy to use(https://material.angular.io/) that adopts this design
+
+### Colors 
+- Camp uses some red/blue/white kinda colours I believe. Lets follow their colors
