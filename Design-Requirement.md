@@ -1,3 +1,8 @@
+## Screens
+
+### Mobile only
+- Since this is going to be used in camp, I am not expecting them to use a computer to view this, thus the design should be heavily considered for mobile users
+
 ## Design System
 
 ### Material
