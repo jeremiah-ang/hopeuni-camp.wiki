@@ -9,6 +9,7 @@
 - Should allow campers to know `1) the current activity` 
 - and `2) a few of the upcoming activity`
 - possibly `3) an option to view the full list` 
+- `4) notes about current/upcoming activities`
 
 ### Campers Info
 
